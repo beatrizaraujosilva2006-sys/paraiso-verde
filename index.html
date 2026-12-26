@@ -492,19 +492,20 @@
                         </select>
                     </div>
 
-                    <div>
-                        <label class="block text-sm font-semibold text-forest mb-2">Época</label>
-                        <div class="grid grid-cols-2 gap-3">
-                            <label class="flex items-center justify-center gap-2 p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-stoneBg transition">
-                                <input type="radio" name="epoca" value="baixa" class="sr-only" checked />
-                                <span class="text-sm font-medium">Época Baixa</span>
-                            </label>
-                            <label class="flex items-center justify-center gap-2 p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-stoneBg transition">
-                                <input type="radio" name="epoca" value="alta" class="sr-only" />
-                                <span class="text-sm font-medium">Época Alta</span>
-                            </label>
-                        </div>
-                    </div>
+                   <div>
+    <label class="block text-sm font-semibold text-forest mb-2">Datas da Estadia</label>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div>
+            <span class="block text-xs text-forest/70 mb-1">Check-in</span>
+            <input type="date" id="res-checkin" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-3 text-forest focus:outline-none focus:border-gold" required />
+        </div>
+        <div>
+            <span class="block text-xs text-forest/70 mb-1">Check-out</span>
+            <input type="date" id="res-checkout" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-3 text-forest focus:outline-none focus:border-gold" required />
+        </div>
+    </div>
+    <p id="res-datas-info" class="mt-2 text-xs text-forest/75"></p>
+</div>
                 </div>
 
                 <div>
