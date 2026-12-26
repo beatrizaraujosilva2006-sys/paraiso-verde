@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Paraíso Verde &amp; SPA — Melgaço</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#1f3a2e',
+                        forestDark: '#15281f',
+                        stoneBg: '#f5f2eb',
+                        stoneBorder: '#e8e1d5',
+                        wood: '#8b5e3c',
+                        gold: '#c5a059',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(
+                180deg,
+                rgba(21, 40, 31, 0.72) 0%,
+                rgba(31, 58, 46, 0.68) 55%,
+                rgba(21, 40, 31, 0.88) 100%
+            );
+        }
+    </style>
+</head>
+<body class="bg-stoneBg text-forest antialiased selection:bg-gold/30 selection:text-forestDark">
+
+    <!-- ==================== NAVEGAÇÃO ==================== -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-forestDark/90 backdrop-blur-md border-b border-gold/20 text-stoneBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <span class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/50 flex items-center justify-center font-serif text-gold text-xl font-bold">
+                    PV
+                </span>
+                <div class="leading-tight">
+                    <span class="block font-serif text-lg tracking-wide text-stoneBg group-hover:text-gold transition">Paraíso Verde</span>
+                    <span class="block text-[11px] uppercase tracking-[0.2em] text-gold/90">Hotel &amp; SPA • Melgaço</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stoneBg/90">
+                <a href="#sobre" class="hover:text-gold transition">O Refúgio</a>
+                <a href="#bungalows" class="hover:text-gold transition">Bungalows</a>
+                <a href="#experiencias" class="hover:text-gold transition">Packs Surpresa</a>
+                <a href="#servicos" class="hover:text-gold transition">Serviços</a>
+                <a href="#reservas" class="px-5 py-2.5 rounded-xl bg-gold text-forestDark font-semibold hover:bg-stoneBg transition shadow">
+                    Reservar
+                </a>
+            </nav>
+
+            <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="md:hidden p-2.5 rounded-xl border border-gold/30 text-stoneBg hover:bg-forest">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-forestDark border-t border-gold/20 px-4 py-4 space-y-3 text-sm">
+            <a href="#sobre" class="block py-2 text-stoneBg/90 hover:text-gold">O Refúgio</a>
+            <a href="#bungalows" class="block py-2 text-stoneBg/90 hover:text-gold">Bungalows</a>
+            <a href="#experiencias" class="block py-2 text-stoneBg/90 hover:text-gold">Packs Surpresa</a>
+            <a href="#servicos" class="block py-2 text-stoneBg/90 hover:text-gold">Serviços</a>
+            <a href="#reservas" class="block text-center py-2.5 rounded-xl bg-gold text-forestDark font-semibold">Reservar Agora</a>
+        </div>
+    </header>
+
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <img
+            src="image_77daf2.png"
+            alt="Vista exterior panorâmica do Hotel Paraíso Verde & SPA em Melgaço"
+            onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/1f3a2e/c5a059?text=Paraiso+Verde+Hotel+%26+SPA';"
+            class="absolute inset-0 w-full h-full object-cover object-center scale-105"
+        />
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-stoneBg py-16">
+            <p class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forestDark/70 border border-gold/40 text-gold text-xs uppercase tracking-[0.22em] mb-6">
+                Parque Nacional da Peneda-Gerês • 15 Bungalows
+            </p>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight leading-tight mb-6">
+                Hotel Paraíso Verde &amp; SPA
+            </h1>
+            <p class="text-base sm:text-xl text-stoneBg/90 max-w-2xl mx-auto leading-relaxed mb-10 font-light">
+                Turismo rural, bem-estar termal e experiências surpresa personalizadas em Melgaço. Escolha o bungalow, o tema e deixe o resto connosco.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#reservas" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gold text-forestDark font-semibold hover:bg-stoneBg transition shadow-lg">
+                    Personalizar Reserva
+                </a>
+                <a href="#bungalows" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-forestDark/70 border border-stoneBg/30 text-stoneBg font-medium hover:border-gold hover:text-gold transition">
+                    Explorar os 15 Bungalows
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. O REFÚGIO ==================== -->
+    <section id="sobre" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center bg-white rounded-2xl p-8 sm:p-12 border border-stoneBorder shadow-sm">
+            <div class="lg:col-span-2 space-y-4">
+                <span class="text-xs uppercase tracking-[0.2em] text-wood font-semibold">Melgaço • Alto Minho</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-forest">
+                    Natureza autêntica com o charme do fator surpresa
+                </h2>
+                <p class="text-forest/80 leading-relaxed">
+                    Situado junto ao Parque Nacional da Peneda-Gerês, o Paraíso Verde reúne 15 bungalows integrados na paisagem, SPA, piscina interior, gastronomia regional e roteiros secretos preparados à medida de cada hóspede.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="p-5 rounded-xl bg-stoneBg border border-stoneBorder text-center">
+                    <span class="block font-serif text-3xl font-bold text-forest">15</span>
+                    <span class="text-xs text-forest/70 uppercase tracking-wider">Bungalows</span>
+                </div>
+                <div class="p-5 rounded-xl bg-stoneBg border border-stoneBorder text-center">
+                    <span class="block font-serif text-3xl font-bold text-forest">5</span>
+                    <span class="text-xs text-forest/70 uppercase tracking-wider">Temas Surpresa</span>
+                </div>
+                <div class="p-5 rounded-xl bg-stoneBg border border-stoneBorder text-center">
+                    <span class="block font-serif text-3xl font-bold text-forest">SPA</span>
+                    <span class="text-xs text-forest/70 uppercase tracking-wider">&amp; Piscina Interior</span>
+                </div>
+                <div class="p-5 rounded-xl bg-stoneBg border border-stoneBorder text-center">
+                    <span class="block font-serif text-3xl font-bold text-forest">IVA</span>
+                    <span class="text-xs text-forest/70 uppercase tracking-wider">&amp; Pequeno-Almoço</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. BUNGALOWS ==================== -->
+    <section id="bungalows" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs uppercase tracking-[0.2em] text-wood font-semibold">Alojamento</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-forest mt-2 mb-4">Os Nossos Bungalows</h2>
+            <p class="text-forest/75">
+                Clique na foto para abrir em grande. Todas as tarifas incluem pequeno-almoço e IVA à taxa em vigor. Época Alta: Jan, Jul, Ago, Set e Dez. Época Baixa: restantes meses.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- 1. Carvalho do Minho -->
+            <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-stoneBorder flex flex-col">
+                <div class="relative h-64 sm:h-72 overflow-hidden group">
+                    <img
+                        id="img-carvalho"
+                        src="image_77cf93.png"
+                        alt="Bungalow Carvalho do Minho"
+                        onclick="abrirLightboxBungalow('carvalho', this.getAttribute('src'))"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/8b5e3c/f5f2eb?text=Carvalho+do+Minho';"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500 cursor-zoom-in"
+                    />
+                    <div class="absolute top-4 left-4 bg-forest/90 backdrop-blur-sm text-stoneBg text-xs font-semibold px-3 py-1.5 rounded-lg pointer-events-none">
+                        4 Unidades
+                    </div>
+                    <div class="absolute bottom-4 right-4 bg-gold text-forest text-xs font-bold px-3 py-1.5 rounded-lg shadow pointer-events-none">
+                        Capacidade: 2 Pessoas
+                    </div>
+                </div>
+
+                <div class="flex gap-2 px-4 pt-3 pb-1 overflow-x-auto">
+                    <button type="button" onclick="trocarFoto('img-carvalho', 'image_77cf93.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border-2 border-forest shrink-0 cursor-pointer">
+                        <img src="image_77cf93.png" alt="Carvalho do Minho - Principal" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=1';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-carvalho', 'Captura de ecrã 2026-12-25 231943.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 231943.png" alt="Carvalho do Minho - Foto 2" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=2';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-carvalho', 'Captura de ecrã 2026-12-25 231950.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 231950.png" alt="Carvalho do Minho - Foto 3" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=3';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-carvalho', 'Captura de ecrã 2026-12-25 232009.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232009.png" alt="Carvalho do Minho - Foto 4" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=4';" class="w-full h-full object-cover" />
+                    </button>
+                </div>
+
+                <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mb-2">Bungalow Carvalho do Minho</h3>
+                        <p class="text-sm text-forest/75 leading-relaxed mb-6">
+                            Refúgio rústico em pedra e madeira com salamandra, varanda panorâmica para o vale e ambiente intimista ideal para casais ou escapadinhas tranquilas.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-sm">
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Baixa</span>
+                                <span class="font-bold text-forest text-lg">100€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Alta</span>
+                                <span class="font-bold text-forest text-lg">120€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                        </div>
+                        <button type="button" onclick="selectBungalow('carvalho')" class="w-full py-3.5 rounded-xl bg-forest text-stoneBg font-semibold hover:bg-wood transition cursor-pointer">
+                            Selecionar no Motor de Reservas
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. Flor da Serra -->
+            <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-stoneBorder flex flex-col">
+                <div class="relative h-64 sm:h-72 overflow-hidden group">
+                    <img
+                        id="img-flor"
+                        src="image_77cc2f.png"
+                        alt="Bungalow Flor da Serra"
+                        onclick="abrirLightboxBungalow('flor', this.getAttribute('src'))"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/8b5e3c/f5f2eb?text=Flor+da+Serra';"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500 cursor-zoom-in"
+                    />
+                    <div class="absolute top-4 left-4 bg-forest/90 backdrop-blur-sm text-stoneBg text-xs font-semibold px-3 py-1.5 rounded-lg pointer-events-none">
+                        4 Unidades
+                    </div>
+                    <div class="absolute bottom-4 right-4 bg-gold text-forest text-xs font-bold px-3 py-1.5 rounded-lg shadow pointer-events-none">
+                        2 Pessoas + 2 Crianças
+                    </div>
+                </div>
+
+                <div class="flex gap-2 px-4 pt-3 pb-1 overflow-x-auto">
+                    <button type="button" onclick="trocarFoto('img-flor', 'image_77cc2f.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border-2 border-forest shrink-0 cursor-pointer">
+                        <img src="image_77cc2f.png" alt="Flor da Serra - Principal" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=1';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-flor', 'Captura de ecrã 2026-12-25 232510.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232510.png" alt="Flor da Serra - Foto 2" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=2';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-flor', 'Captura de ecrã 2026-12-25 232519.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232519.png" alt="Flor da Serra - Foto 3" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=3';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-flor', 'Captura de ecrã 2026-12-25 232532.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232532.png" alt="Flor da Serra - Foto 4" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=4';" class="w-full h-full object-cover" />
+                    </button>
+                </div>
+
+                <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mb-2">Bungalow Flor da Serra</h3>
+                        <p class="text-sm text-forest/75 leading-relaxed mb-6">
+                            Espaço amplo com pé-direito em madeira, sala de convívio e terraço exterior com jardim, pensado para famílias que procuram conforto e natureza.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-sm">
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Baixa</span>
+                                <span class="font-bold text-forest text-lg">120€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Alta</span>
+                                <span class="font-bold text-forest text-lg">140€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                        </div>
+                        <button type="button" onclick="selectBungalow('flor')" class="w-full py-3.5 rounded-xl bg-forest text-stoneBg font-semibold hover:bg-wood transition cursor-pointer">
+                            Selecionar no Motor de Reservas
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. Penedo do Melro -->
+            <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-stoneBorder flex flex-col">
+                <div class="relative h-64 sm:h-72 overflow-hidden group">
+                    <img
+                        id="img-penedo"
+                        src="image_77c8af.png"
+                        alt="Bungalow Penedo do Melro"
+                        onclick="abrirLightboxBungalow('penedo', this.getAttribute('src'))"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/8b5e3c/f5f2eb?text=Penedo+do+Melro';"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500 cursor-zoom-in"
+                    />
+                    <div class="absolute top-4 left-4 bg-forest/90 backdrop-blur-sm text-stoneBg text-xs font-semibold px-3 py-1.5 rounded-lg pointer-events-none">
+                        4 Unidades
+                    </div>
+                    <div class="absolute bottom-4 right-4 bg-gold text-forest text-xs font-bold px-3 py-1.5 rounded-lg shadow pointer-events-none">
+                        Capacidade: 4 Pessoas
+                    </div>
+                </div>
+
+                <div class="flex gap-2 px-4 pt-3 pb-1 overflow-x-auto">
+                    <button type="button" onclick="trocarFoto('img-penedo', 'image_77c8af.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border-2 border-forest shrink-0 cursor-pointer">
+                        <img src="image_77c8af.png" alt="Penedo do Melro - Principal" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=1';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-penedo', 'Captura de ecrã 2026-12-25 232211.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232211.png" alt="Penedo do Melro - Foto 2" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=2';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-penedo', 'Captura de ecrã 2026-12-25 232218.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232218.png" alt="Penedo do Melro - Foto 3" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=3';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-penedo', 'Captura de ecrã 2026-12-25 232231.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 232231.png" alt="Penedo do Melro - Foto 4" onerror="this.onerror=null;this.src='https://placehold.co/160x120/8b5e3c/f5f2eb?text=4';" class="w-full h-full object-cover" />
+                    </button>
+                </div>
+
+                <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mb-2">Bungalow Penedo do Melro</h3>
+                        <p class="text-sm text-forest/75 leading-relaxed mb-6">
+                            Generoso e acolhedor, com casa de banho em pedra, salamandra e varanda para refeições ao ar livre — ideal para grupos de amigos ou famílias maiores.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-sm">
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Baixa</span>
+                                <span class="font-bold text-forest text-lg">180€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Alta</span>
+                                <span class="font-bold text-forest text-lg">200€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                        </div>
+                        <button type="button" onclick="selectBungalow('penedo')" class="w-full py-3.5 rounded-xl bg-forest text-stoneBg font-semibold hover:bg-wood transition cursor-pointer">
+                            Selecionar no Motor de Reservas
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. VIP Águas do Gerês -->
+            <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border-2 border-gold/50 flex flex-col">
+                <div class="relative h-64 sm:h-72 overflow-hidden group">
+                    <img
+                        id="img-vip"
+                        src="image_777298.png"
+                        alt="Bungalow VIP Águas do Gerês"
+                        onclick="abrirLightboxBungalow('vip', this.getAttribute('src'))"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/1f3a2e/c5a059?text=VIP+Aguas+do+Geres';"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500 cursor-zoom-in"
+                    />
+                    <div class="absolute top-4 left-4 bg-gold text-forest text-xs font-bold px-3 py-1.5 rounded-lg shadow pointer-events-none">
+                        ★ VIP • 3 Unidades
+                    </div>
+                    <div class="absolute bottom-4 right-4 bg-forest/90 backdrop-blur-sm text-stoneBg text-xs font-semibold px-3 py-1.5 rounded-lg pointer-events-none">
+                        Capacidade: 2 Pessoas
+                    </div>
+                </div>
+
+                <div class="flex gap-2 px-4 pt-3 pb-1 overflow-x-auto">
+                    <button type="button" onclick="trocarFoto('img-vip', 'image_777298.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border-2 border-forest shrink-0 cursor-pointer">
+                        <img src="image_777298.png" alt="VIP Águas do Gerês - Principal" onerror="this.onerror=null;this.src='https://placehold.co/160x120/1f3a2e/c5a059?text=1';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-vip', 'Captura de ecrã 2026-12-25 234945.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 234945.png" alt="VIP Águas do Gerês - Foto 2" onerror="this.onerror=null;this.src='https://placehold.co/160x120/1f3a2e/c5a059?text=2';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-vip', 'Captura de ecrã 2026-12-25 234959.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 234959.png" alt="VIP Águas do Gerês - Foto 3" onerror="this.onerror=null;this.src='https://placehold.co/160x120/1f3a2e/c5a059?text=3';" class="w-full h-full object-cover" />
+                    </button>
+                    <button type="button" onclick="trocarFoto('img-vip', 'Captura de ecrã 2026-12-25 235011.png', this)" class="w-16 h-12 rounded-lg overflow-hidden border border-stoneBorder shrink-0 cursor-pointer">
+                        <img src="Captura de ecrã 2026-12-25 235011.png" alt="VIP Águas do Gerês - Foto 4" onerror="this.onerror=null;this.src='https://placehold.co/160x120/1f3a2e/c5a059?text=4';" class="w-full h-full object-cover" />
+                    </button>
+                </div>
+
+                <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mb-2">Bungalow VIP Águas do Gerês</h3>
+                        <p class="text-sm text-forest/75 leading-relaxed mb-6">
+                            A nossa tipologia mais exclusiva: acabamentos superiores, lareira em pedra, iluminação quente e privacidade absoluta para uma estadia memorável.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-2 gap-3 mb-6 text-sm">
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Baixa</span>
+                                <span class="font-bold text-forest text-lg">190€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-stoneBg border border-stoneBorder">
+                                <span class="block text-xs text-forest/65">Época Alta</span>
+                                <span class="font-bold text-forest text-lg">210€ <span class="text-xs font-normal">/ noite</span></span>
+                            </div>
+                        </div>
+                        <button type="button" onclick="selectBungalow('vip')" class="w-full py-3.5 rounded-xl bg-forest text-stoneBg font-semibold hover:bg-wood transition cursor-pointer">
+                            Selecionar no Motor de Reservas
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== 4. 5 TEMAS DE EXPERIÊNCIAS SURPRESA ==================== -->
+    <section id="experiencias" class="py-16 sm:py-24 bg-forest text-stoneBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs uppercase tracking-[0.2em] text-gold font-semibold">O Fator Surpresa</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold mt-2 mb-4">5 Temas de Experiências Surpresa</h2>
+                <p class="text-stoneBg/80">
+                    Escolha o tema e o nível do pack (Económico até 50€, Especial 50€–100€ ou Premium &gt;100€). Nós preparamos os momentos secretos da sua estadia.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="p-6 rounded-2xl bg-forestDark/80 border border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <span class="text-gold text-xs uppercase tracking-widest font-semibold">01 • Romance</span>
+                        <h3 class="font-serif text-xl mt-2 mb-2">Romance</h3>
+                        <p class="text-sm text-stoneBg/75">Escapadinhas românticas, piqueniques ao pôr do sol e experiências vínicas a dois.</p>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl bg-forestDark/80 border border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <span class="text-gold text-xs uppercase tracking-widest font-semibold">02 • Sabores</span>
+                        <h3 class="font-serif text-xl mt-2 mb-2">Gastronomia e Tradição</h3>
+                        <p class="text-sm text-stoneBg/75">Degustações de fumeiro, queijos, mel e provas de Alvarinho com produtores locais.</p>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl bg-forestDark/80 border border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <span class="text-gold text-xs uppercase tracking-widest font-semibold">03 • Exploração</span>
+                        <h3 class="font-serif text-xl mt-2 mb-2">Natureza e Descoberta</h3>
+                        <p class="text-sm text-stoneBg/75">Trilhos pedestres, miradouros, percursos secretos e descoberta do Alto Minho.</p>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl bg-forestDark/80 border border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <span class="text-gold text-xs uppercase tracking-widest font-semibold">04 • Equilíbrio</span>
+                        <h3 class="font-serif text-xl mt-2 mb-2">Bem-estar e Relaxamento</h3>
+                        <p class="text-sm text-stoneBg/75">Circuito de SPA, massagens relaxantes, yoga ao ar livre e meditação.</p>
+                    </div>
+                </div>
+                <div class="p-6 rounded-2xl bg-forestDark/80 border border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <span class="text-gold text-xs uppercase tracking-widest font-semibold">05 • Adrenalina</span>
+                        <h3 class="font-serif text-xl mt-2 mb-2">Família e Aventura</h3>
+                        <p class="text-sm text-stoneBg/75">Rafting, canoagem, desafios na natureza e atividades pensadas para todas as idades.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SERVIÇOS & COMODIDADES ==================== -->
+    <section id="servicos" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs uppercase tracking-[0.2em] text-wood font-semibold">Bem-Estar &amp; Comodidades</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-forest mt-2">Tudo para uma estadia completa</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-stoneBorder shadow-sm">
+                <h3 class="font-serif text-xl text-forest mb-2">SPA &amp; Piscina Interior</h3>
+                <p class="text-sm text-forest/75">Circuito aquecido, sauna, banho turco e tratamentos relaxantes após um dia na serra.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-stoneBorder shadow-sm">
+                <h3 class="font-serif text-xl text-forest mb-2">Gastronomia Regional</h3>
+                <p class="text-sm text-forest/75">Pequeno-almoço incluído com produtos locais, almoços e jantares opcionais com IVA incluído.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-stoneBorder shadow-sm">
+                <h3 class="font-serif text-xl text-forest mb-2">Roteiros Personalizados</h3>
+                <p class="text-sm text-forest/75">Packs surpresa adaptados ao perfil de cada hóspede, restrições alimentares e ocasiões especiais.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-stoneBorder shadow-sm">
+                <h3 class="font-serif text-xl text-forest mb-2">Localização Privilegiada</h3>
+                <p class="text-sm text-forest/75">Em Melgaço, às portas do Parque Nacional da Peneda-Gerês, com estacionamento e acesso direto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. MOTOR INTERATIVO DE RESERVAS ==================== -->
+    <section id="reservas" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs uppercase tracking-[0.2em] text-wood font-semibold">Reserva Online</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-forest mt-2 mb-3">Configure a Sua Estadia</h2>
+            <p class="text-forest/75">Preencha os detalhes abaixo e veja o resumo e cálculo em tempo real.</p>
+        </div>
+
+        <form id="reservation-form" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            <div class="lg:col-span-2 bg-white rounded-2xl p-6 sm:p-10 border border-stoneBorder shadow-md space-y-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="bungalow-select" class="block text-sm font-semibold text-forest mb-2">Tipologia de Bungalow</label>
+                        <select id="bungalow-select" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-3 text-forest focus:outline-none focus:border-gold">
+                            <option value="carvalho">Carvalho do Minho (2 pax)</option>
+                            <option value="flor">Flor da Serra (2 pax + 2 crianças)</option>
+                            <option value="penedo">Penedo do Melro (4 pax)</option>
+                            <option value="vip">VIP Águas do Gerês (2 pax)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-forest mb-2">Época</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="flex items-center justify-center gap-2 p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-stoneBg transition">
+                                <input type="radio" name="epoca" value="baixa" class="sr-only" checked />
+                                <span class="text-sm font-medium">Época Baixa</span>
+                            </label>
+                            <label class="flex items-center justify-center gap-2 p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:bg-forest has-[:checked]:text-stoneBg transition">
+                                <input type="radio" name="epoca" value="alta" class="sr-only" />
+                                <span class="text-sm font-medium">Época Alta</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-forest mb-2">Companhia</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        <label class="flex items-center justify-center p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-forest/10 font-medium text-sm">
+                            <input type="radio" name="companhia" value="Casal" class="sr-only" checked />
+                            Casal
+                        </label>
+                        <label class="flex items-center justify-center p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-forest/10 font-medium text-sm">
+                            <input type="radio" name="companhia" value="Família" class="sr-only" />
+                            Família
+                        </label>
+                        <label class="flex items-center justify-center p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-forest/10 font-medium text-sm">
+                            <input type="radio" name="companhia" value="Amigos" class="sr-only" />
+                            Amigos
+                        </label>
+                        <label class="flex items-center justify-center p-3 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-forest/10 font-medium text-sm">
+                            <input type="radio" name="companhia" value="Individual" class="sr-only" />
+                            Individual
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="tema-select" class="block text-sm font-semibold text-forest mb-2">Tema da Experiência Surpresa</label>
+                        <select id="tema-select" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-3 text-forest focus:outline-none focus:border-gold">
+                            <option value="Romance">Romance</option>
+                            <option value="Gastronomia e Tradição">Gastronomia e Tradição</option>
+                            <option value="Natureza e Descoberta">Natureza e Descoberta</option>
+                            <option value="Bem-estar e Relaxamento">Bem-estar e Relaxamento</option>
+                            <option value="Família e Aventura">Família e Aventura</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="nivel-select" class="block text-sm font-semibold text-forest mb-2">Nível do Pack Surpresa</label>
+                        <select id="nivel-select" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-3 text-forest focus:outline-none focus:border-gold">
+                            <option value="none">Sem pack surpresa (0€)</option>
+                            <option value="economico">Económico (até 50€)</option>
+                            <option value="especial" selected>Especial (50€ – 100€)</option>
+                            <option value="premium">Premium (&gt; 100€)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-forest mb-2">Número de Noites</label>
+                    <div class="flex flex-wrap gap-2.5">
+                        <button type="button" data-nights="1" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">1</button>
+                        <button type="button" data-nights="2" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">2</button>
+                        <button type="button" data-nights="3" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">3</button>
+                        <button type="button" data-nights="4" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">4</button>
+                        <button type="button" data-nights="5" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">5</button>
+                        <button type="button" data-nights="6" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">6</button>
+                        <button type="button" data-nights="7" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">7</button>
+                        <button type="button" data-nights="custom" class="night-btn px-4 py-2.5 rounded-xl border border-stoneBorder bg-stoneBg text-sm font-semibold cursor-pointer">+7</button>
+                    </div>
+                    <div id="custom-nights-wrap" class="hidden mt-3 flex items-center gap-3">
+                        <label for="custom-nights-input" class="text-sm text-forest/80">Indique o número de noites (&gt;7):</label>
+                        <input id="custom-nights-input" type="number" min="8" max="60" value="8" class="w-28 rounded-xl border border-stoneBorder bg-stoneBg px-3 py-2 text-sm font-semibold text-forest" />
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-forest mb-2">Refeições Opcionais (por pessoa, IVA incluído)</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer">
+                            <input id="meal-lunch" type="checkbox" class="rounded text-forest focus:ring-gold" />
+                            <span class="text-sm font-medium text-forest">Almoço (+20€/pessoa)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-stoneBorder bg-stoneBg cursor-pointer">
+                            <input id="meal-dinner" type="checkbox" class="rounded text-forest focus:ring-gold" />
+                            <span class="text-sm font-medium text-forest">Jantar (+25€/pessoa)</span>
+                        </label>
+                        <div class="flex items-center gap-2">
+                            <label for="guests-count" class="text-xs font-semibold text-forest/75 whitespace-nowrap">Nº Pessoas:</label>
+                            <input id="guests-count" type="number" min="1" max="8" value="2" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-3 py-2.5 text-sm font-semibold text-forest" />
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="surprise-preferences" class="block text-sm font-semibold text-forest mb-2">
+                        Preferências para o Pack Surpresa (alergias, gostos, celebrações ou notas)
+                    </label>
+                    <textarea
+                        id="surprise-preferences"
+                        rows="3"
+                        placeholder="Ex.: Adoramos vinho Alvarinho, sem frutos secos, aniversário de casamento..."
+                        class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-3 text-sm text-forest focus:outline-none focus:border-gold"
+                    ></textarea>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-stoneBorder">
+                    <div>
+                        <label for="guest-name" class="block text-sm font-semibold text-forest mb-1.5">Nome Completo</label>
+                        <input id="guest-name" type="text" required placeholder="O seu nome" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-2.5 text-sm" />
+                    </div>
+                    <div>
+                        <label for="guest-email" class="block text-sm font-semibold text-forest mb-1.5">Email</label>
+                        <input id="guest-email" type="email" required placeholder="exemplo@email.pt" class="w-full rounded-xl border border-stoneBorder bg-stoneBg px-4 py-2.5 text-sm" />
+                    </div>
+                </div>
+            </div>
+
+            <aside class="bg-forest text-stoneBg rounded-2xl p-6 sm:p-8 shadow-xl border border-gold/30 sticky top-28 space-y-6">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-gold font-semibold">Resumo da Reserva</span>
+                    <h3 id="summary-bungalow" class="font-serif text-2xl mt-1">Bungalow Carvalho do Minho</h3>
+                    <p id="summary-meta" class="text-xs text-stoneBg/75 mt-1">Casal • Época Baixa • Romance</p>
+                </div>
+
+                <div class="space-y-3 text-sm border-y border-stoneBg/15 py-5">
+                    <div class="flex justify-between">
+                        <span class="text-stoneBg/80">Alojamento (<span id="summary-nights">1</span> noite(s))</span>
+                        <span id="summary-accommodation" class="font-semibold">100€</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-stoneBg/80">Pack Surpresa (<span id="summary-pack-label">Especial</span>)</span>
+                        <span id="summary-pack" class="font-semibold">75€</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-stoneBg/80">Refeições opcionais</span>
+                        <span id="summary-meals" class="font-semibold">0€</span>
+                    </div>
+                </div>
+
+                <div class="flex items-baseline justify-between">
+                    <span class="text-sm uppercase tracking-wider text-gold">Total Estimado</span>
+                    <span id="summary-total" class="font-serif text-3xl font-bold text-gold">175€</span>
+                </div>
+
+                <p class="text-[11px] text-stoneBg/70 leading-relaxed">
+                    Inclui pequeno-almoço e IVA à taxa em vigor. Valores de referência para packs: Económico (50€), Especial (75€ ref.), Premium (130€ ref.).
+                </p>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-gold text-forestDark font-bold hover:bg-stoneBg transition shadow-lg cursor-pointer">
+                    Confirmar Pedido de Reserva
+                </button>
+            </aside>
+        </form>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-forestDark text-stoneBg/80 py-12 border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <div>
+                <span class="font-serif text-stoneBg text-lg">Hotel Paraíso Verde &amp; SPA</span>
+                <p class="text-xs text-stoneBg/60">Rua das Carvalhiças, 402, 4960-507 Melgaço • Viana do Castelo</p>
+            </div>
+            <p class="text-xs text-stoneBg/60">© <span id="year"></span> Paraíso Verde. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DE CONFIRMAÇÃO ==================== -->
+    <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-forestDark/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white text-forest rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-gold/40 space-y-5">
+            <div class="w-12 h-12 rounded-full bg-forest text-gold flex items-center justify-center font-serif text-xl font-bold">
+                ✓
+            </div>
+            <div>
+                <h3 class="font-serif text-2xl font-semibold">Pedido de Reserva Registado</h3>
+                <p id="modal-summary" class="text-sm text-forest/80 mt-2 leading-relaxed"></p>
+            </div>
+            <button id="close-modal-btn" type="button" class="w-full py-3 rounded-xl bg-forest text-stoneBg font-semibold hover:bg-wood transition cursor-pointer">
+                Fechar
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX (FOTO EM GRANDE) ==================== -->
+    <div id="foto-lightbox" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="fecharLightbox()">
+        <div class="relative max-w-5xl w-full flex flex-col items-center gap-4" onclick="event.stopPropagation()">
+            <div class="w-full flex items-center justify-between text-stoneBg text-sm">
+                <span id="lightbox-titulo" class="font-serif text-lg sm:text-xl text-gold"></span>
+                <button type="button" onclick="fecharLightbox()" aria-label="Fechar" class="px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-stoneBg font-semibold cursor-pointer">
+                    ✕ Fechar
+                </button>
+            </div>
+
+            <div class="relative w-full flex items-center justify-center">
+                <button type="button" onclick="mudarFotoLightbox(-1)" aria-label="Foto anterior" class="absolute left-2 sm:left-4 z-10 w-11 h-11 rounded-full bg-black/65 hover:bg-gold hover:text-forestDark text-stoneBg text-xl flex items-center justify-center transition cursor-pointer">
+                    ‹
+                </button>
+
+                <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto max-w-full rounded-2xl shadow-2xl object-contain border border-gold/30" />
+
+                <button type="button" onclick="mudarFotoLightbox(1)" aria-label="Próxima foto" class="absolute right-2 sm:right-4 z-10 w-11 h-11 rounded-full bg-black/65 hover:bg-gold hover:text-forestDark text-stoneBg text-xl flex items-center justify-center transition cursor-pointer">
+                    ›
+                </button>
+            </div>
+
+            <div id="lightbox-thumbs" class="flex gap-2 overflow-x-auto max-w-full pb-1"></div>
+        </div>
+    </div>
+
+    <!-- ==================== LÓGICA JAVASCRIPT ==================== -->
+    <script>
+        const BUNGALOWS = {
+            carvalho: { name: 'Bungalow Carvalho do Minho', baixa: 100, alta: 120 },
+            flor: { name: 'Bungalow Flor da Serra', baixa: 120, alta: 140 },
+            penedo: { name: 'Bungalow Penedo do Melro', baixa: 180, alta: 200 },
+            vip: { name: 'Bungalow VIP Águas do Gerês', baixa: 190, alta: 210 },
+        };
+
+        const PACK_PRICES = {
+            none: { label: 'Sem pack', price: 0 },
+            economico: { label: 'Económico (até 50€)', price: 50 },
+            especial: { label: 'Especial (50€–100€)', price: 75 },
+            premium: { label: 'Premium (>100€)', price: 130 },
+        };
+
+        let selectedNightOption = 1;
+
+        function getNightsCount() {
+            if (selectedNightOption === 'custom') {
+                const val = parseInt(document.getElementById('custom-nights-input').value, 10);
+                return Number.isFinite(val) && val >= 8 ? val : 8;
+            }
+            return selectedNightOption;
+        }
+
+        function updateSummary() {
+            const bKey = document.getElementById('bungalow-select').value;
+            const bungalow = BUNGALOWS[bKey];
+            const epoca = document.querySelector('input[name="epoca"]:checked').value;
+            const companhia = document.querySelector('input[name="companhia"]:checked').value;
+            const tema = document.getElementById('tema-select').value;
+            const nivelKey = document.getElementById('nivel-select').value;
+            const pack = PACK_PRICES[nivelKey];
+            const nights = getNightsCount();
+            const guests = Math.max(1, parseInt(document.getElementById('guests-count').value, 10) || 1);
+
+            const nightlyRate = epoca === 'alta' ? bungalow.alta : bungalow.baixa;
+            const accommodationTotal = nightlyRate * nights;
+
+            let mealPerPerson = 0;
+            if (document.getElementById('meal-lunch').checked) mealPerPerson += 20;
+            if (document.getElementById('meal-dinner').checked) mealPerPerson += 25;
+            const mealsTotal = mealPerPerson * guests * nights;
+
+            const total = accommodationTotal + pack.price + mealsTotal;
+
+            document.getElementById('summary-bungalow').textContent = bungalow.name;
+            document.getElementById('summary-meta').textContent = `${companhia} • Época ${epoca === 'alta' ? 'Alta' : 'Baixa'} • ${tema}`;
+            document.getElementById('summary-nights').textContent = nights;
+            document.getElementById('summary-accommodation').textContent = `${accommodationTotal}€`;
+            document.getElementById('summary-pack-label').textContent = pack.label;
+            document.getElementById('summary-pack').textContent = `${pack.price}€`;
+            document.getElementById('summary-meals').textContent = `${mealsTotal}€`;
+            document.getElementById('summary-total').textContent = `${total}€`;
+        }
+
+        window.selectBungalow = function(key) {
+            const select = document.getElementById('bungalow-select');
+            if (select && BUNGALOWS[key]) {
+                select.value = key;
+                updateSummary();
+                document.getElementById('reservas').scrollIntoView({ behavior: 'smooth' });
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+            const nightButtons = document.querySelectorAll('.night-btn');
+            const customWrap = document.getElementById('custom-nights-wrap');
+            const customInput = document.getElementById('custom-nights-input');
+
+            function setActiveNightBtn(option) {
+                selectedNightOption = option;
+                nightButtons.forEach((btn) => {
+                    const isMatch = String(btn.dataset.nights) === String(option);
+                    btn.classList.toggle('bg-forest', isMatch);
+                    btn.classList.toggle('text-stoneBg', isMatch);
+                    btn.classList.toggle('border-forest', isMatch);
+                    btn.classList.toggle('bg-stoneBg', !isMatch);
+                    btn.classList.toggle('text-forest', !isMatch);
+                });
+                customWrap.classList.toggle('hidden', option !== 'custom');
+                updateSummary();
+            }
+
+            nightButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const val = btn.dataset.nights;
+                    setActiveNightBtn(val === 'custom' ? 'custom' : parseInt(val, 10));
+                });
+            });
+
+            setActiveNightBtn(1);
+
+            ['bungalow-select', 'tema-select', 'nivel-select', 'meal-lunch', 'meal-dinner', 'guests-count'].forEach((id) => {
+                document.getElementById(id).addEventListener('change', updateSummary);
+                document.getElementById(id).addEventListener('input', updateSummary);
+            });
+
+            document.querySelectorAll('input[name="epoca"], input[name="companhia"]').forEach((radio) => {
+                radio.addEventListener('change', updateSummary);
+            });
+
+            customInput.addEventListener('input', updateSummary);
+
+            const form = document.getElementById('reservation-form');
+            const modal = document.getElementById('confirm-modal');
+            const modalSummary = document.getElementById('modal-summary');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('guest-name').value.trim();
+                const bungalowText = document.getElementById('summary-bungalow').textContent;
+                const totalText = document.getElementById('summary-total').textContent;
+                const prefs = document.getElementById('surprise-preferences').value.trim();
+
+                modalSummary.textContent = `Obrigado, ${name}. Registámos o seu pedido para ${bungalowText} (${totalText}, IVA e pequeno-almoço incluídos).${prefs ? ` Preferências: "${prefs}".` : ''}`;
+                modal.classList.remove('hidden');
+            });
+
+            document.getElementById('close-modal-btn').addEventListener('click', () => {
+                modal.classList.add('hidden');
+            });
+
+            updateSummary();
+        });
+    </script>
+
+    <script>
+        function trocarFoto(imgId, novoSrc, botaoClicado) {
+            const img = document.getElementById(imgId);
+            if (!img) return;
+
+            img.src = novoSrc;
+
+            const barraMiniaturas = botaoClicado?.parentElement;
+            if (!barraMiniaturas) return;
+
+            barraMiniaturas.querySelectorAll('button').forEach((btn) => {
+                btn.classList.remove('border-2', 'border-forest');
+                btn.classList.add('border', 'border-stoneBorder');
+            });
+
+            botaoClicado.classList.remove('border', 'border-stoneBorder');
+            botaoClicado.classList.add('border-2', 'border-forest');
+        }
+
+        const GALERIAS_BUNGALOWS = {
+            carvalho: {
+                titulo: 'Bungalow Carvalho do Minho',
+                imgId: 'img-carvalho',
+                fotos: [
+                    'image_77cf93.png',
+                    'Captura de ecrã 2026-12-25 231943.png',
+                    'Captura de ecrã 2026-12-25 231950.png',
+                    'Captura de ecrã 2026-12-25 232009.png',
+                ],
+            },
+            flor: {
+                titulo: 'Bungalow Flor da Serra',
+                imgId: 'img-flor',
+                fotos: [
+                    'image_77cc2f.png',
+                    'Captura de ecrã 2026-12-25 232510.png',
+                    'Captura de ecrã 2026-12-25 232519.png',
+                    'Captura de ecrã 2026-12-25 232532.png',
+                ],
+            },
+            penedo: {
+                titulo: 'Bungalow Penedo do Melro',
+                imgId: 'img-penedo',
+                fotos: [
+                    'image_77c8af.png',
+                    'Captura de ecrã 2026-12-25 232211.png',
+                    'Captura de ecrã 2026-12-25 232218.png',
+                    'Captura de ecrã 2026-12-25 232231.png',
+                ],
+            },
+            vip: {
+                titulo: 'Bungalow VIP Águas do Gerês',
+                imgId: 'img-vip',
+                fotos: [
+                    'image_777298.png',
+                    'Captura de ecrã 2026-12-25 234945.png',
+                    'Captura de ecrã 2026-12-25 234959.png',
+                    'Captura de ecrã 2026-12-25 235011.png',
+                ],
+            },
+        };
+
+        let lightboxChaveAtual = null;
+        let lightboxIndiceAtual = 0;
+
+        function renderLightbox() {
+            const galeria = GALERIAS_BUNGALOWS[lightboxChaveAtual];
+            if (!galeria) return;
+
+            const srcAtual = galeria.fotos[lightboxIndiceAtual];
+            const imgGrande = document.getElementById('lightbox-img');
+            imgGrande.src = srcAtual;
+            imgGrande.alt = `${galeria.titulo} - Foto ${lightboxIndiceAtual + 1}`;
+
+            document.getElementById('lightbox-titulo').textContent =
+                `${galeria.titulo} (${lightboxIndiceAtual + 1}/${galeria.fotos.length})`;
+
+            const imgCartao = document.getElementById(galeria.imgId);
+            if (imgCartao) imgCartao.src = srcAtual;
+
+            const thumbs = document.getElementById('lightbox-thumbs');
+            thumbs.innerHTML = '';
+            galeria.fotos.forEach((foto, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `w-16 h-12 rounded-lg overflow-hidden shrink-0 cursor-pointer border-2 ${
+                    idx === lightboxIndiceAtual ? 'border-gold' : 'border-white/25 opacity-70 hover:opacity-100'
+                }`;
+                btn.innerHTML = `<img src="${foto}" alt="Miniatura ${idx + 1}" class="w-full h-full object-cover" />`;
+                btn.onclick = () => {
+                    lightboxIndiceAtual = idx;
+                    renderLightbox();
+                };
+                thumbs.appendChild(btn);
+            });
+        }
+
+        function abrirLightboxBungalow(chave, srcInicial) {
+            const galeria = GALERIAS_BUNGALOWS[chave];
+            if (!galeria) return;
+
+            lightboxChaveAtual = chave;
+            const idxEncontrado = srcInicial ? galeria.fotos.indexOf(srcInicial) : -1;
+            lightboxIndiceAtual = idxEncontrado >= 0 ? idxEncontrado : 0;
+
+            renderLightbox();
+            document.getElementById('foto-lightbox').classList.remove('hidden');
+        }
+
+        function mudarFotoLightbox(delta) {
+            const galeria = GALERIAS_BUNGALOWS[lightboxChaveAtual];
+            if (!galeria) return;
+
+            const total = galeria.fotos.length;
+            lightboxIndiceAtual = (lightboxIndiceAtual + delta + total) % total;
+            renderLightbox();
+        }
+
+        function fecharLightbox() {
+            document.getElementById('foto-lightbox').classList.add('hidden');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const aberto = !document.getElementById('foto-lightbox').classList.contains('hidden');
+            if (!aberto) return;
+            if (e.key === 'Escape') fecharLightbox();
+            if (e.key === 'ArrowLeft') mudarFotoLightbox(-1);
+            if (e.key === 'ArrowRight') mudarFotoLightbox(1);
+        });
+    </script>
+</body>
+</html>
