@@ -732,16 +732,16 @@
         function updateSummary() {
             const bKey = document.getElementById('bungalow-select').value;
             const bungalow = BUNGALOWS[bKey];
-            const epoca = document.querySelector('input[name="epoca"]:checked').value;
+
             const companhia = document.querySelector('input[name="companhia"]:checked').value;
             const tema = document.getElementById('tema-select').value;
             const nivelKey = document.getElementById('nivel-select').value;
             const pack = PACK_PRICES[nivelKey];
-            const nights = getNightsCount();
-            const guests = Math.max(1, parseInt(document.getElementById('guests-count').value, 10) || 1);
+           const nights = getNightsCount();
+const guests = Math.max(1, parseInt(document.getElementById('guests-count').value, 10) || 1);
 
-            const nightlyRate = epoca === 'alta' ? bungalow.alta : bungalow.baixa;
-            const accommodationTotal = nightlyRate * nights;
+const nightlyRate = epoca === 'alta' ? bungalow.alta : bungalow.baixa;
+const accommodationTotal = nightlyRate * nights;
 
             let mealPerPerson = 0;
             if (document.getElementById('meal-lunch').checked) mealPerPerson += 20;
@@ -835,6 +835,23 @@
 
             updateSummary();
         });
+        const checkinEl = document.getElementById('res-checkin');
+    const checkoutEl = document.getElementById('res-checkout');
+
+    if (checkinEl && checkoutEl) {
+        const hoje = new Date().toISOString().split('T')[0];
+        checkinEl.min = hoje;
+
+        const onDateChange = () => {
+            if (checkinEl.value) {
+                checkoutEl.min = checkinEl.value;
+            }
+            updateSummary();
+        };
+
+        checkinEl.addEventListener('change', onDateChange);
+        checkoutEl.addEventListener('change', onDateChange);
+    }
     </script>
 
     <script>
